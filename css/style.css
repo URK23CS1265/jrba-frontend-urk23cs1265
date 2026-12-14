@@ -102,3 +102,7 @@ main, footer { max-width: 75rem; margin: 0 auto; padding: 1rem; }
 .price { font-weight: 700; }
 
 address { font-style: normal; }
+
+.stock { font-weight: 700; color: #B71C1C; }
+.empty { grid-column: 1 / -1; }
+button:disabled { color: #333333; background: #DDDDDD; border-color: #999999; cursor: not-allowed; }
