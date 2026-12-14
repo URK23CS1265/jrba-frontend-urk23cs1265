@@ -30,16 +30,17 @@
 
     <section id="products">
       <h2>Products</h2>
-      <input type="search" id="search-input" placeholder="Search products">
-      <div id="filter-buttons">
-        <button type="button">All</button>
-        <button type="button">Millets</button>
-        <button type="button">Oils</button>
-        <button type="button">Spices</button>
-        <button type="button">Snacks</button>
+      <label for="search-input">Search products</label>
+      <input type="search" id="search-input">
+      <div id="filter-buttons" role="group" aria-label="Category">
+        <button type="button" aria-pressed="true">All</button>
+        <button type="button" aria-pressed="false">Millets</button>
+        <button type="button" aria-pressed="false">Oils</button>
+        <button type="button" aria-pressed="false">Spices</button>
+        <button type="button" aria-pressed="false">Snacks</button>
       </div>
-      <p id="result-count"></p>
-      <p id="status"></p>
+      <p id="result-count" aria-live="polite"></p>
+      <p id="status" role="status"></p>
       <div id="product-grid"></div>
     </section>
 

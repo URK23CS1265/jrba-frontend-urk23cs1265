@@ -32,6 +32,7 @@ function createCard(product) {
   const button = element("button", "Add to cart");
   button.type = "button";
   button.disabled = !product.inStock;
+  button.setAttribute("aria-label", "Add to cart: " + product.name);
   button.addEventListener("click", () => addToCart(product));
 
   card.append(
@@ -76,6 +77,9 @@ filterButtons.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
   category = button.textContent;
+  for (const other of filterButtons.querySelectorAll("button")) {
+    other.setAttribute("aria-pressed", String(other === button));
+  }
   render();
 });
 
