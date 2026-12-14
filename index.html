@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- AI-assisted (Claude), checked by me -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thendral Organics – Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Thendral Organics</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="cart-summary">Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span></p>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Good food from good soil</h1>
+      <p>Fresh millets and cold-pressed oils from local farms</p>
+      <a class="button" href="#products">Shop now</a>
+    </section>
+
+    <section id="products">
+      <h2>Products</h2>
+      <input type="search" id="search-input" placeholder="Search products">
+      <div id="filter-buttons">
+        <button type="button">All</button>
+        <button type="button">Millets</button>
+        <button type="button">Oils</button>
+        <button type="button">Spices</button>
+        <button type="button">Snacks</button>
+      </div>
+      <p id="result-count">Showing 1 of 1 products</p>
+      <p id="status"></p>
+      <div id="product-grid">
+        <article class="card">
+          <img src="https://placehold.co/300x200?text=P01" alt="Foxtail Millet 1 kg" width="300" height="200">
+          <h3>Foxtail Millet 1 kg</h3>
+          <p class="category">Millets</p>
+          <p class="price">₹120.00</p>
+          <button type="button">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Thendral Organics is a small organic food shop in Coimbatore selling millets, cold-pressed oils, spices and healthy snacks.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <address>12, Gandhipuram, Coimbatore – 641012</address>
+    <p>WhatsApp 98765 43210</p>
+    <p>© 2026 Thendral Organics</p>
+  </footer>
+</body>
+</html>

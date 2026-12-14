@@ -1,0 +1,104 @@
+/* AI-assisted (Claude), checked by me */
+:root {
+  --green: #2E7D32;
+  --cream: #FFF8E1;
+  --text: #1B1B1B;
+  --white: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--cream);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  background: var(--green);
+}
+
+.site-header a { color: var(--white); }
+.brand { font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cart-summary { margin: 0; font-weight: 700; }
+
+main, footer { max-width: 75rem; margin: 0 auto; padding: 1rem; }
+
+.hero { text-align: center; padding: 2rem 0; }
+.hero h1 { margin: 0; color: var(--green); }
+
+.button, button {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  color: var(--white);
+  background: var(--green);
+  border: 2px solid var(--green);
+  border-radius: 0.375rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+#search-input {
+  width: 100%;
+  max-width: 24rem;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  font: inherit;
+  border: 2px solid var(--green);
+  border-radius: 0.375rem;
+}
+
+#filter-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+
+/* mobile first: 1 column, then 2 from 600px and 4 from 1024px */
+#product-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 600px) {
+  #product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  #product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  background: var(--white);
+  border: 1px solid var(--green);
+  border-radius: 0.5rem;
+}
+
+.card img { width: 100%; height: auto; }
+.card h3, .card p { margin: 0; }
+.card button { margin-top: auto; }
+.price { font-weight: 700; }
+
+address { font-style: normal; }
